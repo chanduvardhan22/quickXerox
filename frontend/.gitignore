@@ -1,0 +1,16 @@
+#python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+#django
+db.sqlite3
+media/
+staticfiles/
+
+#environment variables
+
+.env
+# vs code
+.vscode/
