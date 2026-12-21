@@ -1,0 +1,12 @@
+# Django database
+Backend/db.sqlite3
+
+# Uploaded files
+Backend/media/
+
+# Virtual environment
+Backend/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
